@@ -12,5 +12,15 @@ Vantagens:
 
 -você nunca precisa procurar arquivos diferentes para encontrar o estilo que afeta seu componente, portanto, a manutenção é fácil, não importa o tamanho da sua base de código.
 
+-Utiliza a lógica do JS na verificação de propriedade e valores para construção de estilo.
 
+Desvantagens:
+
+- Mistura de CSS com JS
+
+-Leitura do código confusa
+
+-Não é possível cachear o CSS
+
+-Performance pode ser afetada
 
